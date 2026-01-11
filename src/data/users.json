@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "ayush_steward",
+      "email": "enzo@ferrari.it",
+      "password_hash": "$2a$12MockHashSteward",
+      "first_name": "Enzo",
+      "last_name": "Ferrari",
+      "status": "Active",
+      "created_at": "2026-01-05 20:27:18",
+      "updated_at": "2026-01-05 22:27:18"
+    },
+    {
+      "id": 2,
+      "username": "niraj_admin",
+      "email": "marco@ferrari.it",
+      "password_hash": "$2a$12MockHashAdmin",
+      "first_name": "Marko",
+      "last_name": "SysAdmin",
+      "status": "Active",
+      "created_at": "2026-01-05 20:27:18",
+      "updated_at": "2026-01-05 22:27:18"
+    },
+    {
+      "id": 3,
+      "username": "ram_analyst",
+      "email": "julia@ferrari.it",
+      "password_hash": "$2a$12MockHashAdmin",
+      "first_name": "Julia",
+      "last_name": "DataScientist",
+      "status": "Active",
+      "created_at": "2026-01-05 20:27:18",
+      "updated_at": "2026-01-05 22:27:18"
+    }
+  ]
+}
